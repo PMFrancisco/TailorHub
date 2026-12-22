@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { use, useState, useEffect } from "react";
 import { SingleContentLayout } from "@/components/layouts/SingleContentLayout";
 import { Spinner } from "@/components/atoms/Spinner";
 import { getRestaurantById } from "@/app/api/restaurants";
@@ -10,7 +10,7 @@ import { NewCommentBox } from "@/components/molecules/NewCommentBox";
 import { FavoriteButton } from "@/components/molecules/FavoriteButton";
 
 export default function RestaurantPage({ params }) {
-  const { restaurantId } = params;
+  const { restaurantId } = use(params);
   const [restaurant, setRestaurant] = useState(null);
   const [loading, setLoading] = useState(true);
   const [reviews, setReviews] = useState([]);

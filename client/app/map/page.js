@@ -1,12 +1,20 @@
 "use client";
 
 import { RestaurantCard } from "@/components/organisms/RestaurantCard";
-import { RestaurantsMap } from "@/components/organisms/RestaurantMap";
 import { useEffect, useState } from "react";
 import { getRestaurants } from "../api/restaurants";
 import { Spinner } from "@/components/atoms/Spinner";
 import { useRouter } from "next/navigation";
 import { TwoContentLayout } from "@/components/layouts/TwoContentLayout";
+import dynamic from "next/dynamic";
+
+const RestaurantsMap = dynamic(
+  () =>
+    import("@/components/organisms/RestaurantMap").then(
+      (mod) => mod.RestaurantsMap
+    ),
+  { ssr: false, loading: () => <Spinner /> }
+);
 
 export default function MapPage() {
   const [restaurants, setRestaurants] = useState([]);
