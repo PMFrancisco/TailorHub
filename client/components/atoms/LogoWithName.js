@@ -1,5 +1,10 @@
-export const LogoWithName = ({className}) => {
+export const LogoWithName = ({ className = "" }) => {
   return (
-    <img src="/images/logo_name.png" alt="TailorHub logo with the name, TailorHub." className={`${className} w-[194px]`}/>
+    <div className={`${className} flex items-center gap-3 text-black`}>
+      <img src="/images/logo.svg" alt="" className="h-11 w-11" />
+      <span className="text-2xl font-semibold whitespace-nowrap">
+        Restaurants List
+      </span>
+    </div>
   );
 };

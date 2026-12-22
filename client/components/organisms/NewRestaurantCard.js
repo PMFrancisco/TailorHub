@@ -21,7 +21,7 @@ export const NewRestaurantCard = () => {
   };
   return (
     <div className="flex flex-col items-center justify-center gap-8 text-black">
-      <StyledImage src="/images/logo.png" />
+      <StyledImage src="/images/logo.svg" />
 
       <div className="flex flex-row items-end px-8 pt-8 gap-8 w-full h-full">
         <div className="w-1/2 h-full">
@@ -38,7 +38,7 @@ export const NewRestaurantCard = () => {
         </div>
       </div>
 
-      <StyledImage src="/images/logo.png" />
+      <StyledImage src="/images/logo.svg" />
     </div>
   );
 };

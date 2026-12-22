@@ -1,7 +1,7 @@
 {
-  "name": "tailorhub",
+  "name": "restaurants-list-app",
   "version": "0.1.0",
-  "description": "TailorHub Technical Test",
+  "description": "Monorepo for a restaurants list application",
   "scripts": {
     "test": "test",
     "prepare": "husky"

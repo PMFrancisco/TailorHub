@@ -10,8 +10,8 @@ export const WelcomeCard = () => {
       <div>
         <Title>Hola,</Title>
         <Paragraph>
-          Bienvenido a la prueba de Tailor hub, en ella has de añadir los
-          restaurantes favoritos donde te gustaría ir en tu onboarding.
+          Bienvenido a Restaurants List. Descubre restaurantes en el mapa,
+          añade los tuyos y guarda tus favoritos.
         </Paragraph>
       </div>
       <Button href="/login" className="border-black">Entrar</Button>
